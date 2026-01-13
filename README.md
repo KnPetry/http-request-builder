@@ -33,4 +33,21 @@ A ideia não foi automatizar ataques, mas dominar os fundamentos que tornam aná
   - Headers de resposta
   - Primeiros 300 caracteres do body
 
-## Estrutura do Projeto
+
+## Aprendizados
+- HTTP não é mágico: é método, header e body
+- Cookies são apenas dados enviados via header
+- Status codes representam decisões do servidor
+- Timeout e tratamento de erro são obrigatórios em scripts reais
+- Estrutura de projeto importa desde o início
+
+## Próximos Passos
+- Análise de tráfego real
+- Sniffing de pacotes
+- Comparação entre requests do código e tráfego capturado
+- Estudos em autenticação e sessões
+
+## Aviso Ético
+Este projeto foi desenvolvido exclusivamente para fins educacionais.
+Nenhuma técnica aqui deve ser utilizada contra sistemas sem autorização explícita.
+
